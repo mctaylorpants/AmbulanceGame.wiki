@@ -8,7 +8,9 @@ Add a sprite as a target. The Indicator class keeps track of all the targets and
 
 `        
 AMBHospital *hospital = [[AMBHospital alloc] init];
+
 ...
+
 [_indicator addTarget:hospital];
 `
 
