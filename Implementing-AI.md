@@ -1,25 +1,16 @@
 # FiniteStateMachine
-Implements an extremely basic finite state machine. Meant to be subclassed so that each state becomes its own function. For instance, to create the TrafficeVehicle AI:
+Implements an extremely basic finite state machine. This class provides the mechanism to change and set states, and run a custom method for every update loop depending on the current state. You can implement it by instantiating an instance of FiniteStateMachine, setting the controller to the class where the state functions are defined, setting an initial state, and calling update.
 
-AMBTrafficVehicleAI.m:
-
-
-
-    @implementation AMBTrafficVehicleAI
-
-    - (void)testFunc {
-        NSLog(@"RUnning state testFunc...");
-    }
-    @end
-
-
-AMBTrafficVehicle.m:
-
-    #import "AMBTrafficVehicleAI.h"
-
+## Implementation
+    #import "FiniteStateMachine.h"
+ 
     ...
 
-        FiniteStateMachine *fsm = [[AMBTrafficVehicleAI alloc]init];
-        [fsm setState:@selector(testFunc)]; // sets the current state
-        [fsm update]; // will run AMBTrafficVehicleAI's testFunc method
+        FiniteStateMachine *fsm = [[FiniteStateMachine alloc]init];
+        fsm.controller = self;
+        [fsm setState:@selector(testFunc)];
+        [fsm update]; // should run this object's testFunc
 
+    - (void)testFunc {
+        NSLog(@"testFunc in AMBTrafficVehicle");
+    }
