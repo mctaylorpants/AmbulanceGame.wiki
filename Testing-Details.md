@@ -13,6 +13,19 @@ First off, here's where the game is at so far:
 * The win/lose conditions aren't implemented yet, but there's a 3-minute timer on the level in the alpha build
 * There's no way to restart the game right now, so if you want to start from the beginning, just kill the app (double-click the home screen button, find the game and swipe up on it)
 
+# Installing the Game
+I sent you each an `.ipa` file. Save this to your computer, connect your iPhone/iPad to your computer, then double-click on this ipa file. 
+
+Then, in iTunes, navigate to your device's page (where you choose what to sync, etc) and click the Apps tab. 
+
+You should see "Dash!" listed. Click Install; the button text should change to "Will Install."
+
+Click Apply or Sync at the bottom.
+
+That should be it! You can disconnect your device, find it on your home screen and open it. Again, if you need to restart it, just kill the app with the instructions above. 
+
+I needed your Device ID because Apple requires that test version of apps be tied directly to specific devices, so it won't work on another iOS device. But if you want to use it on another, send me the device ID and I'll send you a new `.ipa` file.
+
 # Feedback
 I feel like I have all the large building blocks in place at this point, so what I want to focus on now is the core gameplay. Right now my idea is that there will be three modes: a **timed mode**, which is what's in the alpha build you're playing, where you have to rescue a specific number of patients in a given time period; a **sudden death** mode, Crazy Taxi style, where there's a countdown timer and you can add more time by rescuing a patient, the goal being to rack up as many points as possible and avoid running out the clock; and an **endless mode**, where you can literally play forever.
 
