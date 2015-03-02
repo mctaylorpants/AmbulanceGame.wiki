@@ -16,7 +16,7 @@ First off, here's where the game is at so far:
 # Feedback
 I feel like I have all the large building blocks in place at this point, so what I want to focus on now is the core gameplay. Right now my idea is that there will be three modes: a **timed mode**, which is what's in the alpha build you're playing, where you have to rescue a specific number of patients in a given time period; a **sudden death** mode, Crazy Taxi style, where there's a countdown timer and you can add more time by rescuing a patient, the goal being to rack up as many points as possible and avoid running out the clock; and an **endless mode**, where you can literally play forever.
 
-Here's the kind of feedback I want: would you play it? Does this sound cool? Is there anything you would add, remove or change about the core mechanics (e.g. the idea of needing fuel, the challenge of navigating to a patient and then navigating back to the hospital, the amount of traffic)? 
+Here's the kind of feedback I want: would you play it? Does this sound cool? Is there anything you would add, remove or change about the core mechanics (e.g. the idea of needing fuel, the challenge of navigating to a patient and then navigating back to the hospital, the amount of traffic, the way in which you accrue points)? 
 
 The other big category is controls: how do the controls feel to you? Do they feel intuitive, or were they frustrating? Were there times where you were trying to make the ambulance do one thing and it did something else?
 
