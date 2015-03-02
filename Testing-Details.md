@@ -14,7 +14,7 @@ First off, here's where the game is at so far:
 * There's no way to restart the game right now, so if you want to start from the beginning, just kill the app (double-click the home screen button, find the game and swipe up on it)
 
 # Installing the Game
-I sent you each an `.ipa` file. Save this to your computer, connect your iPhone/iPad to your computer, then double-click on this ipa file. 
+I sent you each an `.ipa` file. Save this to your computer, connect your iPhone/iPad to your computer, then double-click on this ipa file. Alternatively, go to iTunes and do File > Add to Library, then select the ipa file. 
 
 Then, in iTunes, navigate to your device's page (where you choose what to sync, etc) and click the Apps tab. 
 
