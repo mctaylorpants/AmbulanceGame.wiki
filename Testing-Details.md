@@ -8,7 +8,7 @@ First off, here's where the game is at so far:
 
 * It's playable – yay!
 * There's an in-game tutorial that you should play first. I'm intentionally not going to tell you much about how to play the game because I want to make sure the controls make sense.
-* Most of the graphics are temp placeholders.
+* Some of the graphics are still temp placeholders.
 * There are no sound effects yet.
 * The win/lose conditions aren't implemented yet, but there's a 3-minute timer on the level in the alpha build
 * There's no way to restart the game right now, so if you want to start from the beginning, just kill the app (double-click the home screen button, find the game and swipe up on it)
